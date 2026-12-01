@@ -3,41 +3,44 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Page not found — KCG</title>
+<title>Page not found | KCG</title>
 <meta name="robots" content="noindex">
+<meta name="theme-color" content="#0E2A47">
 <link rel="icon" href="/assets/favicon.ico" sizes="any">
 <link rel="icon" href="/assets/img/favicon-32.png" type="image/png" sizes="32x32">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/styles.css">
-<style>
-  .nf { min-height: 100dvh; display: grid; place-items: center; text-align: center; position: relative; overflow: hidden; }
-  .nf .wrap { position: relative; }
-  .nf-code { font-family: var(--display); font-size: clamp(4rem, 16vw, 9rem); line-height: 1; letter-spacing: -.05em; }
-  .nf p { color: var(--muted); margin: 18px auto 32px; max-width: 46ch; }
-  .nf .hero-bg { position: absolute; inset: 0; }
-</style>
+<link rel="stylesheet" href="/assets/styles.css?v=4">
 </head>
 <body>
-  <main class="nf">
-    <div class="hero-bg" aria-hidden="true">
-      <div class="glow glow-a"></div>
-      <div class="glow glow-b"></div>
-      <div class="grid-overlay"></div>
+
+<div class="topbar">
+  <div class="wrap">
+    <span class="topbar-addr">29 West Broadway, Gettysburg, PA 17325</span>
+    <div class="topbar-links">
+      <a href="tel:+17175493600">717-549-3600</a>
+      <a href="mailto:contact@k-c-g.net">contact@k-c-g.net</a>
     </div>
-    <div class="wrap">
-      <a class="brand" href="/" style="margin-bottom:26px" aria-label="KCG LLC — home">
-        <img class="brand-lockup" src="/assets/img/kcg-logo-light.png" width="454" height="150"
-             alt="KCG LLC — Video Solutions, Virtual Communications">
-      </a>
-      <h1 class="nf-code grad">404</h1>
-      <p>That page doesn't exist. The room, however, is still available &mdash; head back and tell us what you're building.</p>
-      <div class="hero-actions" style="justify-content:center">
-        <a class="btn btn-primary" href="/">Back to home</a>
-        <a class="btn btn-ghost" href="/#contact">Start a project</a>
-      </div>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/" aria-label="KCG LLC, Keyser Consulting Group, home">
+      <img src="/assets/img/kcg.png" width="454" height="150" alt="KCG LLC, Video Solutions, Virtual Communications">
+    </a>
+  </div>
+</header>
+
+<main class="nf">
+  <div class="wrap">
+    <h1>Page not found</h1>
+    <p>The page you were looking for isn't here. It may have moved when we updated the site.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="/">Go to Home Page</a>
+      <a class="btn btn-outline" href="/work.html">See Our Work</a>
+      <a class="btn btn-outline" href="/#contact">Request a Quote</a>
     </div>
-  </main>
+  </div>
+</main>
+
 </body>
 </html>

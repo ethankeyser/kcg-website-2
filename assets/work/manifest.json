@@ -11,7 +11,7 @@
   "slug": "visitation-enclosure",
   "cat": "secure",
   "title": "Hardened steel enclosure",
-  "cap": "Fabricated enclosure housing the display, camera, speakers and handset \u2014 serviceable from the front.",
+  "cap": "Fabricated enclosure housing the display, camera, speakers and handset, serviceable from the front.",
   "w": 600,
   "h": 800
  },
@@ -35,7 +35,7 @@
   "slug": "viewsonic-lobby",
   "cat": "large",
   "title": "ViewSonic interactive panel",
-  "cap": "Interactive panel in an open work area \u2014 scale shown against a standing figure.",
+  "cap": "Interactive panel in an open work area, shown to scale next to a standing person.",
   "w": 800,
   "h": 800
  },
@@ -115,7 +115,7 @@
   "slug": "touch-panel-room",
   "cat": "collab",
   "title": "Touch-panel control",
-  "cap": "Room control on the credenza \u2014 one panel to start, join, and share.",
+  "cap": "Room control on the credenza: one panel to start, join and share.",
   "w": 370,
   "h": 800
  },
@@ -147,7 +147,7 @@
   "slug": "meeting-room-02",
   "cat": "collab",
   "title": "Board room",
-  "cap": "Longer table, same standards-based layout \u2014 one design scaled to a bigger room.",
+  "cap": "Longer table with the same standard layout, one design scaled to a bigger room.",
   "w": 370,
   "h": 800
  },
